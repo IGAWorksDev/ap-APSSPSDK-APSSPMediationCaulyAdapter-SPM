@@ -10,22 +10,15 @@
 ## 최소 요구사항
 
 | 항목 | 요구 버전 |
-|---|---|
-| **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
-| Swift Tools | `5.9` 이상 |
-| 네트워크 SDK | `CaulySDK` |
+|---
 
-**설치**
+## 3012500.0.2
 
-```swift
-.package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationCaulyAdapter-SPM.git",
-         exact: "3012500.0.0")
-```
+CaulySDK `3.1.25` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
 
-> `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
-
----
+2026-12-07
 
 ## 3012500.0.0
 
@@ -35,6 +28,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-11-24
 
+## 3012400.0.2
+
+CaulySDK `3.1.24` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 3012400.0.0
 
 CaulySDK `3.1.24` 대응
@@ -43,6 +44,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-10-15
 
+## 3012300.0.2
+
+CaulySDK `3.1.23` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 3012300.0.0
 
 CaulySDK `3.1.23` 대응
@@ -50,6 +59,14 @@ CaulySDK `3.1.23` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-10-15
+
+## 3012200.0.2
+
+CaulySDK `3.1.22` 대응 · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 3012200.0.1
 
@@ -66,4 +83,3 @@ CaulySDK `3.1.22` 대응 · SPM 개별 배포 시작
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
-
